@@ -16,13 +16,20 @@
 <body>
 
 <!-- =========================================================
-     EDITE AQUI: número de WhatsApp com DDI e DDD, só números.
-     Exemplo: 5591988887777
-     Enquanto estiver vazio, os botões de contato levam ao LinkedIn.
+     CONFIGURAÇÃO DE CONTATO: altere só esta parte.
+
+     WHATSAPP: seu celular com DDD, do jeito que preferir.
+       Exemplos que funcionam: "91 98888-7777", "(91) 98888-7777", "5591988887777"
+       O código 55 do Brasil é colocado automaticamente.
+     Enquanto estiver vazio (""), o botão "Agendar uma conversa"
+     leva ao LinkedIn e o botão verde flutuante fica escondido.
+
+     FORMULARIO: link do Google Forms de inscrição no intensivo.
      ========================================================= -->
 <script>
-  const WHATSAPP = "";
-  const LINKEDIN = "https://www.linkedin.com/in/paulotassio";
+  const WHATSAPP   = "";
+  const FORMULARIO = "https://docs.google.com/forms/d/e/1FAIpQLSdddXPqRqijJSbQ_6tha_GY1LY4jLnpC49Pg28T9AjZh6edUg/viewform";
+  const LINKEDIN   = "https://www.linkedin.com/in/paulotassio";
 </script>
 
 <header>
@@ -87,13 +94,14 @@
         <div class="price">R$ 197</div>
         <p class="muted">à vista no Pix</p>
         <div class="info">
-          <div><span>Quando</span><span>Janeiro de 2027</span></div>
+          <div><span>Quando</span><span>11 a 15 de janeiro de 2027</span></div>
+          <div><span>Dias</span><span>Segunda a sexta</span></div>
           <div><span>Horário</span><span>19h às 21h</span></div>
           <div><span>Formato</span><span>Ao vivo pelo Google Meet</span></div>
           <div><span>Vagas</span><span>20 alunos</span></div>
           <div><span>Bônus</span><span>Gravações e material em PDF</span></div>
         </div>
-        <a class="btn btn-primary btn-full wa" data-msg="Olá, Prof. Paulo! Quero saber mais sobre o Intensivo de Férias de Python." href="#">Garantir minha vaga</a>
+        <a class="btn btn-primary btn-full form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdddXPqRqijJSbQ_6tha_GY1LY4jLnpC49Pg28T9AjZh6edUg/viewform" target="_blank" rel="noopener">Garantir minha vaga</a>
       </div>
     </div>
   </div>
@@ -303,9 +311,19 @@
 
 <script>
   document.getElementById("ano").textContent = new Date().getFullYear();
+  // Link do formulário de inscrição
+  document.querySelectorAll("a.form-link").forEach(function (a) {
+    if (FORMULARIO) a.href = FORMULARIO;
+  });
+
+  // Botões de WhatsApp (mentoria e botão verde flutuante)
+  var numero = WHATSAPP.replace(/\D/g, "");
+  if (numero && numero.length <= 11) numero = "55" + numero;
   document.querySelectorAll("a.wa").forEach(function (a) {
-    if (WHATSAPP) {
-      a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.msg || "Olá!");
+    if (numero) {
+      a.href = "https://wa.me/" + numero + "?text=" + encodeURIComponent(a.dataset.msg || "Olá!");
+    } else if (a.classList.contains("wa-float")) {
+      a.style.display = "none";
     } else {
       a.href = LINKEDIN;
     }
