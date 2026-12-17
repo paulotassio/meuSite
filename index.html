@@ -1,451 +1,317 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prof. Msc. Paulo Tássio | Programação, Robótica e IA</title>
-  <!-- Fontes modernas e profissionais -->
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilo.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prof. Paulo Tássio | Python e Java na prática</title>
+<meta name="description" content="Aprenda Python e Java na prática com o Prof. Paulo Tássio: intensivo de férias, mentoria individual, livros e aulas gratuitas no YouTube.">
+<meta property="og:title" content="Prof. Paulo Tássio | Python e Java na prática">
+<meta property="og:description" content="Intensivo de férias, mentoria, livros e aulas gratuitas no YouTube.">
+<meta property="og:url" content="https://paulotassio.com.br/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
 </head>
-
 <body>
-  <!-- Imagem de fundo com nome do professor -->
-  <div class="top-image">
-    <h1>Prof. Msc. Paulo Tássio</h1>
+
+<!-- =========================================================
+     EDITE AQUI: número de WhatsApp com DDI e DDD, só números.
+     Exemplo: 5591988887777
+     Enquanto estiver vazio, os botões de contato levam ao LinkedIn.
+     ========================================================= -->
+<script>
+  const WHATSAPP = "";
+  const LINKEDIN = "https://www.linkedin.com/in/paulotassio";
+</script>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio">Prof. Paulo <span>Tássio</span></a>
+    <button class="burger" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('open')">☰</button>
+    <ul class="menu" onclick="this.classList.remove('open')">
+      <li><a href="#intensivo">Intensivo</a></li>
+      <li><a href="#mentoria">Mentoria</a></li>
+      <li><a href="#livros">Livros</a></li>
+      <li><a href="#youtube">YouTube</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+    </ul>
   </div>
+</header>
 
-  <!-- Menu de navegação -->
-  <header>
-    <div class="menu-container">
-    <button class="menu-toggle" id="menu-toggle">☰</button>
-      <nav>
-        <a href="#sobre">Sobre Mim</a>
-        <a href="#formacao">Formação Acadêmica</a>
-        <a href="#pesquisa">Linha de Pesquisa</a>
-        <a href="#premios">Prêmios</a>
-        <a href="#disciplinas">Disciplinas</a>
-        <a href="#contato">Contato</a>
-      </nav>
+<!-- ===================== TOPO ===================== -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+    <p class="kicker">Programação sem enrolação</p>
+    <h1>Aprenda Python e Java na prática, do zero ao primeiro projeto.</h1>
+    <p class="lead">30 disciplinas de TI ministradas no ensino superior, agora em formato direto: turmas ao vivo, mentoria individual, livros e aulas gratuitas.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#intensivo">Quero a vaga no intensivo</a>
+      <a class="btn btn-ghost" href="#livros">Conhecer os livros</a>
     </div>
-  </header>
+    <div class="badges">
+      <span class="badge">🎓 Mestre e doutorando em Eng. Elétrica (UFPA)</span>
+      <span class="badge">🐍 Python · ☕ Java · 🔐 Segurança · 📊 Dados</span>
+      <span class="badge">📚 Autor de livros de programação</span>
+      <span class="badge">🏅 Professor Destaque 2023, 2024 e 2025</span>
+    </div>
+    </div>
+    <img class="hero-photo" src="imagens/perfil/img_topo.png" alt="Foto do Prof. Paulo Tássio">
+  </div>
+</section>
 
-  <!-- Hero -->
-  <section class="hero">
-    <h2>Programação | Robótica | Inteligência Artificial</h2>
-    <p>Bem-vindo ao site pessoal do Prof. Msc. Paulo Tássio, entusiasta e pesquisador nas áreas de tecnologia, programação mobile e inteligência computacional. Aqui você encontrará informações sobre seus projetos, cursos e pesquisas.</p>
-  </section>
+<!-- ===================== INTENSIVO ===================== -->
+<section id="intensivo">
+  <div class="wrap">
+    <span class="tag">Turma de férias · vagas limitadas</span>
+    <h2 class="mt-sm">Intensivo de Férias: Python do Zero</h2>
+    <p class="lead">5 encontros ao vivo e online para sair escrevendo código de verdade, mesmo sem nunca ter programado.</p>
 
-  <!-- Seção de Vídeo -->
-  <div class="video-link">
-    <a href="https://globoplay.globo.com/v/4561278/" target="_blank">
-      <img src="imagens/videos/thumb_video.jpg" alt="Assista no Globoplay" class="thumb-video">
-      <p>▶ Assista a entrevista sobre meu trabalho de TCC</p>
+    <div class="offer">
+      <div class="card">
+        <h3>O que você vai construir</h3>
+        <ol class="steps">
+          <li><strong>Encontro 1: Primeiros passos</strong><span>Instalação, variáveis, entrada e saída de dados.</span></li>
+          <li><strong>Encontro 2: Decisões e repetições</strong><span>if, while e for com exercícios do dia a dia.</span></li>
+          <li><strong>Encontro 3: Listas e funções</strong><span>Organizar dados e reaproveitar código.</span></li>
+          <li><strong>Encontro 4: Arquivos e banco de dados</strong><span>Salvar e consultar informações de verdade.</span></li>
+          <li><strong>Encontro 5: Projeto final</strong><span>Um sistema de cadastro completo, feito por você.</span></li>
+        </ol>
+      </div>
+
+      <div class="price-box">
+        <!-- EDITE: preço, datas, horário e vagas -->
+        <p class="kicker kicker-light">Investimento</p>
+        <div class="price">R$ 197</div>
+        <p class="muted">à vista no Pix</p>
+        <div class="info">
+          <div><span>Quando</span><span>Janeiro de 2027</span></div>
+          <div><span>Horário</span><span>19h às 21h</span></div>
+          <div><span>Formato</span><span>Ao vivo pelo Google Meet</span></div>
+          <div><span>Vagas</span><span>20 alunos</span></div>
+          <div><span>Bônus</span><span>Gravações e material em PDF</span></div>
+        </div>
+        <a class="btn btn-primary btn-full wa" data-msg="Olá, Prof. Paulo! Quero saber mais sobre o Intensivo de Férias de Python." href="#">Garantir minha vaga</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MENTORIA ===================== -->
+<section id="mentoria">
+  <div class="wrap">
+    <p class="kicker">Atendimento individual</p>
+    <h2>Mentoria em Programação</h2>
+    <p class="lead">Encontros online, um a um, focados exatamente na sua dificuldade.</p>
+
+    <div class="grid g3">
+      <div class="card">
+        <h3>📘 Para estudantes</h3>
+        <p>Dificuldade em lógica, Python, Java, C ou estruturas de dados? A gente resolve juntos, no seu ritmo.</p>
+      </div>
+      <div class="card">
+        <h3>🧭 Para TCC e projetos</h3>
+        <p>Orientação de metodologia, arquitetura e preparação para a banca. Você faz o trabalho, eu oriento o caminho.</p>
+      </div>
+      <div class="card">
+        <h3>💼 Para quem quer mudar de área</h3>
+        <p>Plano de estudos, portfólio e primeiros projetos para entrar em desenvolvimento, dados ou segurança.</p>
+      </div>
+    </div>
+
+    <div class="card card-row">
+      <div>
+        <!-- EDITE: valor da mentoria -->
+        <h3>A partir de R$ 100 por hora</h3>
+        <p>Pacotes com desconto a partir de 4 encontros.</p>
+      </div>
+      <a class="btn btn-primary wa" data-msg="Olá, Prof. Paulo! Tenho interesse na mentoria." href="#">Agendar uma conversa</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LIVROS ===================== -->
+<!-- CONFIRA: qual link da Amazon é de qual livro (ordem atual: Python, Java Vol. 1, Java Vol. 2). -->
+<section id="livros">
+  <div class="wrap">
+    <p class="kicker">Estude no seu ritmo</p>
+    <h2>Meus livros</h2>
+    <p class="lead">Explicação curta, exemplo de código e o resultado na tela, em cada assunto. Escolha o formato: livro físico pela UICLAP ou ebook na Amazon.</p>
+
+    <div class="grid g3">
+      <div class="card book">
+        <div class="cover has-img"><img src="https://storage.googleapis.com/images.uiclap.com/capa/ua237312.jpg" alt="Capa do livro Python na prática" loading="lazy"></div>
+        <h3>Python na prática</h3>
+        <p>Do primeiro programa a um sistema completo com banco de dados (SQLite) e janelas (Tkinter). Para quem nunca programou.</p>
+        <div class="btns">
+          <a class="btn btn-ui" href="https://loja.uiclap.com/titulo/ua237312" target="_blank" rel="noopener">📗 Livro físico</a>
+          <a class="btn btn-amz" href="https://a.co/d/02HVMbSU" target="_blank" rel="noopener">📱 Ebook</a>
+        </div>
+      </div>
+
+      <div class="card book">
+        <div class="cover has-img"><img src="https://storage.googleapis.com/images.uiclap.com/capa/ua237334.jpg" alt="Capa do livro Java na prática" loading="lazy"></div>
+        <h3>Java na prática</h3>
+        <p>Fundamentos e orientação a objetos com JDK 25 e NetBeans, com exercícios e gabarito comentado em todos os capítulos.</p>
+        <div class="btns">
+          <a class="btn btn-ui" href="https://loja.uiclap.com/titulo/ua237334" target="_blank" rel="noopener">📗 Livro físico</a>
+          <a class="btn btn-amz" href="https://a.co/d/07Cj2wVK" target="_blank" rel="noopener">📱 Ebook</a>
+        </div>
+      </div>
+
+      <div class="card book">
+        <div class="cover has-img"><img src="https://storage.googleapis.com/images.uiclap.com/capa/ua237344.jpg" alt="Capa do livro Java na prática Volume 2" loading="lazy"></div>
+        <h3>Java na prática: Volume 2</h3>
+        <p>Aplicações de verdade: janelas, banco de dados, coleções, streams, testes com JUnit, tarefas simultâneas e rede.</p>
+        <div class="btns">
+          <a class="btn btn-ui" href="https://loja.uiclap.com/titulo/ua237344" target="_blank" rel="noopener">📗 Livro físico</a>
+          <a class="btn btn-amz" href="https://a.co/d/0ard38dt" target="_blank" rel="noopener">📱 Ebook</a>
+        </div>
+      </div>
+    </div>
+    <p class="note">Alunos do intensivo e da mentoria usam os livros como material de apoio.</p>
+  </div>
+</section>
+
+<!-- ===================== YOUTUBE ===================== -->
+<section id="youtube">
+  <div class="wrap yt">
+    <div>
+      <p class="kicker">Conteúdo gratuito</p>
+      <h2>Aulas no YouTube</h2>
+      <p class="lead">Dicas rápidas de Python e Java, erros comuns de iniciantes e aulas completas, de graça.</p>
+      <ul class="check">
+        <li>Vídeos curtos para estudar no intervalo</li>
+        <li>Aulas ao vivo com tira-dúvidas</li>
+        <li>Projetos práticos passo a passo</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-yt" href="https://www.youtube.com/@paulotassio-prof?sub_confirmation=1" target="_blank" rel="noopener">▶ Inscrever-se no canal</a>
+      </div>
+    </div>
+    <!-- DICA: para mostrar um vídeo em destaque, troque o bloco abaixo por:
+         <iframe class="yt-video"
+           src="https://www.youtube.com/embed/ID_DO_VIDEO" allowfullscreen></iframe> -->
+    <a class="yt-box" href="https://www.youtube.com/@paulotassio-prof" target="_blank" rel="noopener">
+      <div class="play"></div>
+      <h3>@paulotassio-prof</h3>
+      <p class="muted">Assista às aulas mais recentes</p>
     </a>
   </div>
+</section>
 
-  <!-- Carrossel de imagens -->
-  <div class="carousel-container">
-        <div class="carousel">
-            <!-- Adicione suas imagens aqui -->
-            <img src="imagens/galeria/img01.jpg" alt="Imagem 1">
-            <img src="imagens/galeria/img02.jpg" alt="Imagem 2">
-            <img src="imagens/galeria/img03.jpg" alt="Imagem 3">
-            <img src="imagens/galeria/img04.jpg" alt="Imagem 4">
-            <img src="imagens/galeria/img05.jpg" alt="Imagem 5">
-            <img src="imagens/galeria/img06.jpg" alt="Imagem 6">
-            <img src="imagens/galeria/img07.jpg" alt="Imagem 7">
-            <img src="imagens/galeria/img08.jpeg" alt="Imagem 8">
-            <img src="imagens/galeria/img09.jpeg" alt="Imagem 9">
-            <img src="imagens/galeria/img10.jpeg" alt="Imagem 10">
-            <img src="imagens/galeria/img11.jpeg" alt="Imagem 11">
-            <img src="imagens/galeria/img12.jpeg" alt="Imagem 12">
-            <img src="imagens/galeria/img13.jpeg" alt="Imagem 13">
-            <img src="imagens/galeria/img14.jpeg" alt="Imagem 14">
-            <img src="imagens/galeria/img15.jpeg" alt="Imagem 15">
-            <img src="imagens/galeria/img16.jpeg" alt="Imagem 16">
-            <img src="imagens/galeria/img17.jpeg" alt="Imagem 17">
-        </div>
-        <button class="nav-button prev">&#10094;</button>
-        <button class="nav-button next">&#10095;</button>
-        <div class="dots"></div>
+<!-- ===================== SOBRE ===================== -->
+<section id="sobre">
+  <div class="wrap about">
+    <div>
+      <p class="kicker">Quem ensina</p>
+      <h2>Paulo Tássio</h2>
+      <p class="muted mt-xs">Engenheiro de Computação, mestre e doutorando em Engenharia Elétrica com ênfase em Computação Aplicada pela UFPA. Professor de cursos de TI no ensino superior em Belém e Castanhal, com experiência em programação, redes, segurança, dados e sistemas embarcados. Pesquisa redes, desenvolvimento mobile, inteligência artificial e tecnologia assistiva.</p>
+      <div class="btns">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/paulotassio" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="http://lattes.cnpq.br/3873143082751275" target="_blank" rel="noopener">Currículo Lattes</a>
+      </div>
+      <a href="https://globoplay.globo.com/v/4561278/" target="_blank" rel="noopener" class="video-tcc">
+        <img src="imagens/videos/thumb_video.jpg" alt="Entrevista no Globoplay">
+        <p>▶ Assista à entrevista sobre meu TCC (BlueVision)</p>
+      </a>
     </div>
-
-  <section id="livros-recomendados">
-    
-    <h2 class="hero">Dicas de Leitura Direto da Minha Autoria!</h2>
-    
-    <div class="livros-conteiner">
-
-      <div class="livro-card">
-        <a href="https://a.co/d/0eeyYalP" target="_blank">
-          <img src="https://m.media-amazon.com/images/I/71gtwB3lHKL._SL1500_.jpg" alt="Java na prática: Fundamentos e orientação a objetos" class="capa-livro">
-        </a>
-        <button class="toggle-descricao">Ler sobre este livro</button>
-        <div class="descricao-livro" style="display: none;">
-          <p>Aprenda Java do jeito certo: praticando, com a versão mais atual da linguagem. <strong>Recomendo!</strong></p>
+    <div>
+      <h3>Formação</h3>
+      <ul class="timeline">
+        <li><b>Doutorado em Engenharia Elétrica (Computação Aplicada)</b><span>UFPA · em andamento</span></li>
+        <li><b>Pós-graduação em Gestão na Cibersegurança Empresarial</b><span>Faculdade Estácio de Sá · 2025</span></li>
+        <li><b>Pós-graduação em Ciência de Dados e Big Data Analytics</b><span>Faculdade Estácio de Sá · 2024-2025</span></li>
+        <li><b>Mestrado em Engenharia Elétrica (Computação Aplicada)</b><span>UFPA · 2019</span></li>
+        <li><b>Graduação em Engenharia de Computação</b><span>Faculdade Estácio de Belém · 2016</span></li>
+      </ul>
+      <h3 class="mt-lg">Prêmios e registro</h3>
+      <ul class="timeline">
+        <li><b>🏅 Professor Destaque</b><span>Melhores professores do Brasil · 2023.1, 2023.2, 2024.1, 2024.2 e 2025.1</span></li>
+        <li><b>🏅 Estrela Acadêmica 2023</b><span>Melhores professores do Brasil</span></li>
+        <li><b>💾 Software registrado: LibrasGram</b><span>Software educacional de português para surdos · BR512025002611-0</span></li>
+      </ul>
+      <details>
+        <summary>Ver as 30 disciplinas que já ministrei</summary>
+        <div class="chips">
+          <span class="chip">Aplicação de Cloud, IoT e Indústria 4.0 em Python</span>
+          <span class="chip">Arquitetura de Computadores</span>
+          <span class="chip">Avaliação de Desempenho</span>
+          <span class="chip">Desenvolvimento Rápido em Python</span>
+          <span class="chip">Desenvolvimento Web (HTML5, CSS3, JavaScript e PHP)</span>
+          <span class="chip">Eletrônica Digital</span>
+          <span class="chip">Empreendedorismo</span>
+          <span class="chip">Engenharia de Software</span>
+          <span class="chip">Estatística</span>
+          <span class="chip">Fundamentos de Redes de Computadores</span>
+          <span class="chip">Gestão da Inovação Tecnológica</span>
+          <span class="chip">Inteligência Computacional</span>
+          <span class="chip">Introdução à Segurança da Informação</span>
+          <span class="chip">Lógica de Programação com Python</span>
+          <span class="chip">Microcontroladores</span>
+          <span class="chip">Padrões de Projetos em Java</span>
+          <span class="chip">Paradigmas de Programação com Python</span>
+          <span class="chip">Programação Embarcada</span>
+          <span class="chip">Programação Orientada a Objetos com Java</span>
+          <span class="chip">Programação em C</span>
+          <span class="chip">Programação em Python</span>
+          <span class="chip">Programação para Dispositivos Móveis Android</span>
+          <span class="chip">Qualidade de Projeto de Software</span>
+          <span class="chip">Robótica</span>
+          <span class="chip">Robótica com Arduino</span>
+          <span class="chip">Segurança Cibernética</span>
+          <span class="chip">Sistemas Digitais</span>
+          <span class="chip">Sistemas Operacionais</span>
+          <span class="chip">Teoria da Computação</span>
+          <span class="chip">Tópicos de Big Data em Python</span>
         </div>
-      </div>
-    
-      <div class="livro-card">
-        <a href="https://a.co/d/02N8TZHy" target="_blank">
-          <img src="https://m.media-amazon.com/images/I/71x1Ag-ZSHL._SL1500_.jpg" alt="Python na Prática: Do zero às aplicações com banco de dados" class="capa-livro">
-        </a>
-        <button class="toggle-descricao">Ler sobre este livro</button>
-        <div class="descricao-livro" style="display: none;">
-          <p>Python na prática leva você do primeiro programa até uma aplicação completa, com janelas, botões e banco de dados. Não é preciso ter experiência anterior. Cada assunto é apresentado com uma explicação curta, um exemplo de código e o resultado que ele mostra na tela.</p>
-        </div>
-      </div>
-
-      <div class="livro-card">
-        <a href="https://amzn.to/4jKwomK" target="_blank">
-          <img src="https://m.media-amazon.com/images/I/71dH97FwGbL._SL1500_.jpg" alt="Python Para Desenvolvedores" class="capa-livro">
-        </a>
-        <button class="toggle-descricao">Ler sobre este livro</button>
-        <div class="descricao-livro" style="display: none;">
-          <p>Código Limpo é um clássico essencial para quem deseja escrever software de qualidade. Ensina boas práticas de codificação com foco em legibilidade, simplicidade e manutenção. Com exemplos práticos, este livro mostra como transformar código ruim em código limpo. <strong>Eu indico para desenvolvedores que buscam evoluir profissionalmente.</strong></p>
-        </div>
-      </div>
-    
-
-      <div class="livro-card">
-        <a href="https://amzn.to/44kpnof" target="_blank">
-          <img src="https://m.media-amazon.com/images/I/61OKqJ+8AzL._SL1000_.jpg" alt="Introdução à Programação com Python – 4ª Edição: Algoritmos e lógica de programação para iniciantes" class="capa-livro">
-        </a>
-        <button class="toggle-descricao">Ler sobre este livro</button>
-        <div class="descricao-livro" style="display: none;">
-          <p>Este livro aborda de forma clara e prática conceitos fundamentais de programação, como algoritmos e lógica de programação, utilizando Python. Com exemplos e exercícios, o autor facilita o aprendizado, tornando o conteúdo acessível e interessante para quem está começando. Ideal para quem quer entender os fundamentos da programação de forma sólida.</p>
-        </div>
-      </div>
-
-      <h6>*Você me ajuda ao adiquier um exemplar pelo link assima, pois como associado da Amazon, posso receber uma comissão por compras qualificadas.</h6>
+      </details>
     </div>
+  </div>
+</section>
 
-  </section>
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="faq">
+  <div class="wrap">
+    <p class="kicker">Dúvidas frequentes</p>
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Preciso saber programar para fazer o intensivo?</summary><p>Não. O intensivo começa do zero. Basta ter um computador com internet e vontade de praticar.</p></details>
+    <details><summary>As aulas ficam gravadas?</summary><p>Sim. Se perder um encontro, você assiste à gravação e tira dúvidas no encontro seguinte.</p></details>
+    <details><summary>Tem certificado?</summary><p>Sim, um certificado digital de participação é enviado a quem comparecer a pelo menos 4 encontros.</p></details>
+    <details><summary>Como funciona o pagamento?</summary><p>Por Pix. A vaga é confirmada após o pagamento.</p></details>
+    <details><summary>E se eu desistir?</summary><p>Você pode pedir reembolso integral até 7 dias após a compra ou até o fim do primeiro encontro, o que ocorrer primeiro.</p></details>
+    <details><summary>Prefiro livro físico ou ebook?</summary><p>O conteúdo é o mesmo. O físico é impresso sob demanda pela UICLAP e enviado para sua casa; o ebook é entregue na hora pela Amazon.</p></details>
+  </div>
+</section>
 
-
-  <!-- Seções de conteúdo -->
-  <section class="sections" id="sobre">
-
-    <div class="card_duplo">
-
-      <div class="card2">
-        <h3>Sobre Mim</h3>
-        <p>Atualmente é doutorando no Programa de Pós-graduação em Engenharia Elétrica (PPGEE) da Universidade Federal do Pará (UFPA), professor na Faculdade Estácio de Castanhal, professor na Faculdade FACI Wyden em Belém, foi professor substituto na Universidade Federal do Pará em 2022 e 2023, cursando Pós-Graduação em Ciência de Dados e Big Data Analytics. Mestre em Engenharia Elétrica, com ênfase em Computação Aplicada, pelo Programa de Pós-Graduação em Engenharia Elétrica (PPGEE) da Universidade Federal do Pará. Possui graduação em Engenharia de Computação pela Faculdade Estácio campus IESAM, experiência na área de programação mobile e microcontroladores, participou do Grupo de Robótica Aplicada do IESAM em 2015 e 2016 como membro e vice-coordenador, foi bolsista do CNPq (período: Agosto de 2014 à Julho de 2015) como o projeto BlueVison, baseado em aplicativo para o sistema operacional Android, que visa auxiliar a locomoção de deficientes visuais em vias publicas.</p>
-      </div>
-
-      <div class="card" id="formacao">
-        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-        <div class="card-header">
-          <i class="fas fa-graduation-cap"></i>
-          <h3>Formação Acadêmica</h3>
-        </div>
-        <ul class="formacao-lista">
-          <li>
-            <i class="fas fa-flask"></i>
-            <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-              <div>
-                <strong>Doutorando:</strong> Engenharia Eletrica com Ênfase em Computação Aplicada<br>
-                <span>Universidade Federal do Pará (2026)</span>
-              </div>
-            </div>
-          </li>
-          <li>
-            <i class="fas fa-flask"></i>
-            <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-              <div>
-                <strong>Mestrado:</strong> Engenharia Eletrica com Ênfase em Computação Aplicada<br>
-                <span>Universidade Federal do Pará (2019)</span>
-              </div>
-            </div>
-          </li>         
-          <li>
-            <i class="fas fa-laptop-code"></i>
-            <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-              <div>
-                <strong>Pós-graduação:</strong> Ciência de Dados e Big Data Analytics<br>
-                <span>Faculdade de Estácio de Sá (2024-2025)</span>
-              </div>
-            </div>
-          </li>
-          
-          <li>
-            <i class="fas fa-laptop-code"></i>
-            <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-              <div>
-                <strong>Pós-graduação:</strong> Gestão na Cibersegurança Empresarial<br>
-                <span>Faculdade de Estácio de Sá (2025)</span>
-              </div>
-            </div>
-          </li>
-          <li>
-            <i class="fas fa-user-graduate"></i>
-            <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-              <div>
-                <strong>Graduação:</strong> Engenharia de Computação<br>
-                <span>Faculdade Estácio de Belém (2016)</span>
-              </div>
-            </div>
-          </li>        
-        </ul>
-      </div>
-      </div>
-
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="ano"></span> Paulo Tássio · Projeto pessoal, sem vínculo com as instituições em que leciono.</div>
+    <div>
+      <a href="https://www.youtube.com/@paulotassio-prof" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/in/paulotassio" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="http://lattes.cnpq.br/3873143082751275" target="_blank" rel="noopener">Lattes</a>
     </div>
+  </div>
+</footer>
 
+<a class="wa-float wa" data-msg="Olá, Prof. Paulo! Vim pelo site." href="#" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.8 0-3.6-.5-5.2-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4C5.5 10 10.2 5.3 16 5.3S26.5 10 26.5 15.7 21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
 
-    <div class="card" id="disciplinas">
-      <h3>Disciplinas Ministradas</h3>
-      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">☁️ <strong>Aplicação de Cloud, IoT e Indústria 4.0 em Python</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🖥️ <strong>Arquitetura de Computadores</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">📈 <strong>Avaliação de Desempenho</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">⚡ <strong>Desenvolvimento Rápido em Python</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🌐 <strong>Desenvolvimento Web em HTML5, CSS3, Javascript e PHP</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🔌 <strong>Eletrônica Digital</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🚀 <strong>Empreendedorismo</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🧑‍💻 <strong>Engenharia de Software</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">📊 <strong>Estatística</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🌐 <strong>Fundamentos de Redes de Computadores</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">💡 <strong>Gestão da Inovação Tecnológica</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🧠 <strong>Inteligência Computacional</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🔐 <strong>Introdução à Segurança da Informação</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🐍 <strong>Lógica de Programação com Python</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🔧 <strong>Microcontroladores</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🧩 <strong>Padrões de Projetos em Java</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🧪 <strong>Paradigmas de Programação com Python</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">📟 <strong>Programação Embarcada</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">☕ <strong>Programação Orientada a Objetos com Java</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">💻 <strong>Programação em C</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🐍 <strong>Programação em Python</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">📱 <strong>Programação para Dispositivos Móveis Android</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">✅ <strong>Qualidade de Projeto de Software</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🤖 <strong>Robótica</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🔩 <strong>Robótica com Arduino</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🛡️ <strong>Segurança Cibernética</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🔢 <strong>Sistemas Digitais</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">💾 <strong>Sistemas Operacionais</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">📐 <strong>Teoria da Computação</strong></div>
-        <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">🗂️ <strong>Tópicos de Big Data em Python</strong></div>
-      </div>
-      </div>
-    </div>
-
-    <div class="card_duplo">  
-
-      <div class="card" id="premios">
-        <h3>Prêmios e Patente</h3>
-        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-          🏅 <strong>Patente Programa de Computador</strong><br>
-          LibrasGram: software educacional de português para surdos<br>
-          Software registrado: <span>BR512025002611-0</span>
-        </div>
-       
-        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 10px; margin-bottom: 10px;">
-          🏅 <strong>Estrela Acadêmica 2023</strong><br>
-          Melhores professores do Brasil
-        </div>
-
-        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 10px; margin-bottom: 10px;">
-          🏅 <strong>Professor Destaque 2025.1</strong><br>
-          Melhores professores do Brasil
-        </div>
-
-        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 10px; margin-bottom: 10px;">
-          🏅 <strong>Professor Destaque 2024.2</strong><br>
-          Melhores professores do Brasil
-        </div>
-
-        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 10px; margin-bottom: 10px;">
-          🏅 <strong>Professor Destaque 2024.1</strong><br>
-          Melhores professores do Brasil
-        </div>
-
-        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 10px; margin-bottom: 10px;">
-          🏅 <strong>Professor Destaque 2023.2</strong><br>
-          Melhores professores do Brasil
-        </div>
-
-        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 10px; margin-bottom: 10px;">
-          🏅 <strong>Professor Destaque 2023.1</strong><br>
-          Melhores professores do Brasil
-        </div>
-      </div>    
-
-      <div class="card" id="pesquisa">
-        <h3>Linhas de Pesquisa</h3>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-          <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-            🌐 <strong>Redes de Computadores</strong>
-          </div>
-          <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-            📱 <strong>Desenvolvimento Mobile</strong>
-          </div>
-          <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-            🧠 <strong>Inteligência Artificial</strong>
-          </div>
-          <div style="flex: 1 1 45%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-            ♿ <strong>Tecnologia Assistiva</strong>
-          </div>
-          <div style="flex: 1 1 100%; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
-            🎓🤖 Aplicações: <strong>Educação</strong> e <strong>Indústria 4.0</strong>
-          </div>
-        </div>
-      </div>
-
-      <div class="card" id="contato">
-        <h3>Contato</h3>
-        <p>Email: paulo.melo@estacio.br<br>
-          LinkedIn: <a href="https://www.linkedin.com/in/paulotassio" target="_blank" style="color: #00e5ff;">PauloTassio</a><br>
-          Lattes: <a href="http://lattes.cnpq.br/3873143082751275" target="_blank" style="color: #00e5ff;">Currículo Lattes</a><br>
-        </p>
-      </div>
-      
-    </div>
-
-    
-  </section>
-
-  <footer>
-    &copy; 2025 Desenvolvido por Paulo Tássio. Todos os direitos reservados.
-  </footer>
-
-
-  <!-- Script para carregar e rotacionar imagens automaticamente -->
-  <script>
-        const carousel = document.querySelector('.carousel');
-        const images = document.querySelectorAll('.carousel img');
-        const prevButton = document.querySelector('.prev');
-        const nextButton = document.querySelector('.next');
-        const dotsContainer = document.querySelector('.dots');
-        let currentIndex = 0;
-        let interval;
-
-        // Criar pontos de navegação
-        images.forEach((_, index) => {
-            const dot = document.createElement('span');
-            dot.classList.add('dot');
-            if (index === 0) dot.classList.add('active');
-            dot.addEventListener('click', () => goToSlide(index));
-            dotsContainer.appendChild(dot);
-        });
-
-        const dots = document.querySelectorAll('.dot');
-
-        function updateCarousel() {
-            carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
-            dots.forEach((dot, index) => {
-                dot.classList.toggle('active', index === currentIndex);
-            });
-        }
-
-        function goToSlide(index) {
-            currentIndex = index;
-            if (currentIndex >= images.length) currentIndex = 0;
-            if (currentIndex < 0) currentIndex = images.length - 1;
-            updateCarousel();
-            resetInterval();
-        }
-
-        function nextSlide() {
-            goToSlide(currentIndex + 1);
-        }
-
-        function prevSlide() {
-            goToSlide(currentIndex - 1);
-        }
-
-        // Auto-play
-        function startInterval() {
-            interval = setInterval(nextSlide, 5000);
-        }
-
-        function resetInterval() {
-            clearInterval(interval);
-            startInterval();
-        }
-
-        // Event listeners
-        nextButton.addEventListener('click', nextSlide);
-        prevButton.addEventListener('click', prevSlide);
-
-        // Iniciar auto-play
-        startInterval();
-
-        // Pausar quando o mouse estiver sobre o carrossel
-        carouselContainer.addEventListener('mouseenter', () => clearInterval(interval));
-        carouselContainer.addEventListener('mouseleave', startInterval);
-
-        const toggleButton = document.getElementById('menu-toggle');
-        const navMenu = document.getElementById('nav-menu');
-
-        toggleButton.addEventListener('click', () => {
-          navMenu.classList.toggle('show');
-        });
-
-        
-    </script>
-
-    <script type="text/javascript">
-      document.getElementById('menu-toggle').addEventListener('click', () => {
-        document.querySelector('nav').classList.toggle('show');
-      });
-
-      // Ajuste de rolagem para links do menu
-      document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-          e.preventDefault();
-          const targetId = this.getAttribute('href').substring(1);
-          const targetElement = document.getElementById(targetId);
-          if (targetElement) {
-            const header = document.querySelector('header');
-            const headerHeight = header.offsetHeight;
-            const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - headerHeight;
-
-            window.scrollTo({
-              top: targetPosition,
-              behavior: 'smooth'
-            });
-
-            // Fecha o menu em telas menores após clicar
-            if (window.innerWidth <= 600) {
-              document.querySelector('nav').classList.remove('show');
-            }
-          }
-        });
-      });
-    </script>
-
-    <script>
-      document.querySelectorAll('.toggle-descricao').forEach(btn => {
-        btn.addEventListener('click', function () {
-          const descricao = this.nextElementSibling;
-          if (descricao.style.display === "none") {
-            descricao.style.display = "block";
-            this.textContent = "Ler menos";
-          } else {
-            descricao.style.display = "none";
-            this.textContent = "Ler sobre este livro";
-          }
-        });
-      });
-    </script>
-
+<script>
+  document.getElementById("ano").textContent = new Date().getFullYear();
+  document.querySelectorAll("a.wa").forEach(function (a) {
+    if (WHATSAPP) {
+      a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.msg || "Olá!");
+    } else {
+      a.href = LINKEDIN;
+    }
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+</script>
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
