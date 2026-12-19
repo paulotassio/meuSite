@@ -8,10 +8,19 @@
 <meta property="og:title" content="Prof. Paulo Tássio | Python e Java na prática">
 <meta property="og:description" content="Intensivo de férias, mentoria, livros e aulas gratuitas no YouTube.">
 <meta property="og:url" content="https://paulotassio.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paulotassio.com.br/imagens/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="imagens/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="imagens/apple-touch-icon.png">
+<meta name="theme-color" content="#0b1220">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=3">
 </head>
 <body>
 
@@ -81,7 +90,12 @@
       <div class="price-box">
         <!-- EDITE: preço, datas, horário e vagas -->
         <p class="kicker kicker-light">Investimento</p>
-        <div class="price">R$ 197</div>
+        <!-- Lote promocional: some sozinho depois de 31/12 e o preço volta a R$ 197 -->
+        <div class="lote" data-ate="2027-01-01T00:00:00-03:00">
+          <p class="lote-tag">Lote promocional até 31/12</p>
+          <div class="price">R$ 147 <span class="price-old">R$ 197</span></div>
+        </div>
+        <div class="price preco-cheio">R$ 197</div>
         <p class="muted">à vista no Pix</p>
         <div class="info">
           <div><span>Quando</span><span>11 a 15 de janeiro de 2027</span></div>
@@ -279,7 +293,7 @@
     <details><summary>As aulas ficam gravadas?</summary><p>Sim. Se perder um encontro, você assiste à gravação e tira dúvidas no encontro seguinte.</p></details>
     <details><summary>Tem certificado?</summary><p>Sim, um certificado digital de participação é enviado a quem comparecer a pelo menos 4 encontros.</p></details>
     <details><summary>Como funciona o pagamento?</summary><p>Por Pix. A vaga é confirmada após o pagamento.</p></details>
-    <details><summary>E se eu desistir?</summary><p>Você pode pedir reembolso integral até 7 dias após a compra ou até o fim do primeiro encontro, o que ocorrer primeiro.</p></details>
+    <details><summary>E se eu desistir?</summary><p>Você pode desistir em até 7 dias após o pagamento e receber o valor integral de volta, como garante o Código de Defesa do Consumidor. Basta avisar pelo WhatsApp. O material completo em PDF e o certificado são enviados ao final do intensivo.</p></details>
     <details><summary>Prefiro livro físico ou ebook?</summary><p>O conteúdo é o mesmo. O físico é impresso sob demanda pela UICLAP e enviado para sua casa; o ebook é entregue na hora pela Amazon.</p></details>
   </div>
 </section>
@@ -301,6 +315,14 @@
 
 <script>
   document.getElementById("ano").textContent = new Date().getFullYear();
+  // Lote promocional: mostra R$ 147 até a data em data-ate; depois, só R$ 197
+  document.querySelectorAll(".lote").forEach(function (l) {
+    var ativo = new Date() < new Date(l.dataset.ate);
+    l.style.display = ativo ? "" : "none";
+    var cheio = l.parentNode.querySelector(".preco-cheio");
+    if (cheio) cheio.style.display = ativo ? "none" : "";
+  });
+
   // Link do formulário de inscrição
   document.querySelectorAll("a.form-link").forEach(function (a) {
     if (FORMULARIO) a.href = FORMULARIO;
